@@ -12,6 +12,7 @@ export default function Footer() {
     { name: 'About', to: 'about' },
     { name: 'Skills', to: 'skills' },
     { name: 'Projects', to: 'projects' },
+    { name: 'Journey', to: 'experience' },
     { name: 'Contact', to: 'contact' },
   ];
 

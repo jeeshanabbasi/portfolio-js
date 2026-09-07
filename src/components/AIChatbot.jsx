@@ -23,10 +23,11 @@ const knowledge = {
 
   projects: [
     {
-      name: 'Service Booking App',
+      name: 'Episync',
       type: 'Full Stack',
-      tech: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB'],
-      desc: 'A comprehensive platform for booking services with user authentication, provider management, cart, checkout, and admin dashboard with dark mode.',
+      tech: ['React', 'Tailwind CSS', 'Node.js', 'MongoDB'],
+      desc: 'A modern media streaming platform with co-watching capabilities, AI chat integration, and sleek dark mode UI.',
+      live: 'https://episync.vercel.app/',
     },
     {
       name: 'Task Manager',
@@ -40,6 +41,14 @@ const knowledge = {
       type: 'Frontend',
       tech: ['React', 'Tailwind CSS', 'Vite'],
       desc: 'An elegant e-commerce front-end for a printing business with rotating hero banners, product catalogs, and smooth scroll animations.',
+      live: 'https://printpoint-seven.vercel.app/',
+    },
+    {
+      name: 'Service Booking App',
+      type: 'Full Stack',
+      tech: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB'],
+      desc: 'A comprehensive platform for booking services with user authentication, provider management, cart, checkout, and admin dashboard with dark mode.',
+      live: 'https://service-management-system-eosin.vercel.app/',
     },
   ],
 
@@ -48,13 +57,13 @@ const knowledge = {
       role: 'Full Stack Developer',
       org: 'Freelance / Self Projects',
       period: '2024 - Present',
-      desc: 'Building modern full-stack web applications using MERN stack — service booking platforms, task managers, and portfolio websites.',
+      desc: 'Building modern full-stack web applications using MERN stack — media streaming platforms, task managers, and portfolio websites.',
     },
   ],
 
   education: [
-    { degree: 'Bachelor of Computer Applications (BCA)', year: '2023 - Present', place: 'University, Bikaner' },
-    { degree: 'Higher Secondary (12th)', year: '2021 - 2023', place: 'Senior Secondary School, Bikaner' },
+    { degree: 'Bachelor of Computer Applications (BCA)', year: '2023 - 2026 (Completed · Result Awaited)', place: 'B.J.S. Rampuria Jain College, Bikaner' },
+    { degree: 'Senior Secondary (12th – Commerce)', year: '2022 - 2023 (72.40%)', place: 'Shastri Bal Vidya Mandir Sr. Sec. School, Bikaner' },
   ],
 };
 

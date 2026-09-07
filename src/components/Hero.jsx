@@ -78,7 +78,7 @@ export default function Hero() {
                   </MagneticButton>
                 </Link>
 
-                <a href="/resume.html" target="_blank" rel="noreferrer">
+                <a href="/resume.pdf" download="Mohammed_Jeeshan_Resume.pdf" target="_blank" rel="noreferrer">
                   <MagneticButton className="px-5 py-2.5 md:px-5 md:py-2.5 rounded-full bg-emerald-50 dark:bg-emerald-500/10 border border-emerald-200 dark:border-emerald-500/20 text-emerald-600 dark:text-emerald-400 font-medium hover:bg-emerald-500 hover:text-white transition-all flex items-center gap-2 shadow-md md:shadow-sm text-sm md:text-sm">
                     <Download size={16} className="md:w-[15px] md:h-[15px]" /> Download CV
                   </MagneticButton>
